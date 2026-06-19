@@ -1,0 +1,20 @@
+# Proyecto Individual - Multimedia y Automatización
+
+Este repositorio contiene el desarrollo correspondiente a las actividades individuales obligatorias de la materia.
+
+## Estructura del Proyecto
+* **`Backend_JSON/`**: Módulo de automatización de estados basado en persistencia ligera utilizando archivos planos JSON.
+* **`Pipeline_C#/`**: Aplicación de consola en .NET 10.0 para el procesamiento digital de imágenes a nivel de píxel (Suavizado, Clasificación de Texturas y Pixel Art).
+
+## Requisitos e Instalación
+
+### 1. Módulo Backend (JSON)
+* Copiar la carpeta `Backend_JSON` dentro del directorio raíz de su servidor local (ej. `htdocs` en XAMPP).
+* Iniciar el servidor Apache.
+* Acceder a la plataforma web mediante el navegador local. No requiere configuración de base de datos relacional tradicional (RDBMS), ya que el almacenamiento se gestiona de forma nativa a través de la lectura/escritura síncrona en archivos JSON.
+
+### 2. Módulo Pipeline (C#)
+* Abrir la carpeta `Pipeline_C#` con Visual Studio 2022 o VS Code.
+* Asegurarse de contar con los componentes del SDK de .NET 10.0 instalados.
+* Colocar los archivos de imagen base (`fondo.jpg`, `vaca.png` y `granja.png`) dentro del directorio de compilación ejecutable (`bin/Debug/net10.0/`).
+* Compilar y ejecutar presionando `F5` para procesar la secuencia matricial de píxeles y filtros intermedios.
